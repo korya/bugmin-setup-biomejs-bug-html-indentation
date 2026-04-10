@@ -1,0 +1,11 @@
+{
+  "name": "biome-html-script-indent-bug",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "repro": "git checkout -- index.html && biome check --write index.html; git --no-pager diff -- index.html"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.11"
+  }
+}
